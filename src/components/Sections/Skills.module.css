@@ -1,0 +1,116 @@
+/* Skills.module.css - Feminine Elegant Theme */
+
+.section {
+  padding: 100px 0;
+  background: linear-gradient(135deg, #fffafa 0%, #fef2f2 50%, #fff5f7 100%);
+  position: relative;
+  overflow: hidden;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 2rem;
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.title {
+  font-size: clamp(2rem, 5vw, 3rem);
+  font-weight: 700;
+  background: linear-gradient(135deg, #be185d 0%, #ec4899 50%, #f472b6 100%);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.subtitle {
+  color: #d946ef;
+  font-size: 1rem;
+  font-weight: 500;
+  margin-bottom: 1rem;
+}
+
+/* Grid Layout */
+.skillsGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2rem;
+}
+
+/* Skill Card */
+.skillCard {
+  background: rgba(255, 255, 255, 0.6);
+  border: 1px solid rgba(236, 72, 153, 0.25);
+  border-radius: 20px;
+  padding: 1.5rem;
+  backdrop-filter: blur(15px);
+  transition: all 0.3s ease;
+}
+
+.skillCard:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 30px rgba(236, 72, 153, 0.15);
+  border-color: rgba(236, 72, 153, 0.4);
+}
+
+.skillHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.skillName {
+  font-weight: 600;
+  font-size: 1.125rem;
+  background: linear-gradient(135deg, #be185d, #ec4899);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.skillPercent {
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: #be185d;
+}
+
+/* Progress Bar */
+.progressBar {
+  width: 100%;
+  height: 10px;
+  background: rgba(236, 72, 153, 0.1);
+  border-radius: 50px;
+  overflow: hidden;
+  position: relative;
+}
+
+.progressFill {
+  height: 100%;
+  border-radius: 50px;
+  background: linear-gradient(135deg, #ec4899 0%, #f472b6 50%, #fbbf24 100%);
+  transition: width 0.6s ease;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .title {
+    font-size: 2rem;
+  }
+  .skillsGrid {
+    gap: 1.5rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .skillCard {
+    padding: 1rem;
+  }
+  .skillName {
+    font-size: 1rem;
+  }
+}

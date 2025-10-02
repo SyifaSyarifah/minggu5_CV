@@ -1,0 +1,35 @@
+.footer {
+  background: linear-gradient(135deg, #1a1a1a, #2d2d2d);
+  color: white;
+  text-align: center;
+  padding: 2rem 1rem;
+}
+
+.footer_container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.socialLinks {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  margin-bottom: 1rem;
+}
+
+.socialLink {
+  color: white;
+  font-size: 2rem;  /* lebih besar */
+  transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.socialLink:hover {
+  color: #ec4899;   /* hover pink */
+  transform: scale(1.2);
+}
+
+.footer_subtext {
+  opacity: 0.7;
+  font-size: 0.85rem;
+  margin-top: 1rem;
+}

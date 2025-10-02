@@ -1,0 +1,11 @@
+.card {
+  background-color: var(--white);
+  border-radius: var(--border-radius);
+  box-shadow: var(--shadow);
+  transition: var(--transition);
+}
+
+.cardHover {
+  transform: translateY(-5px);
+  box-shadow: var(--shadow-hover);
+}
